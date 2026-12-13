@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qbench"
+version = "0.1.0"
+description = "Quantum (QAOA) vs classical optimisation on real problems, measured fairly."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+keywords = ["quantum computing", "qaoa", "qubo", "optimization", "benchmark"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+qbench = "qbench.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["qbench*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

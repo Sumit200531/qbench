@@ -1,0 +1,4027 @@
+{
+ "suite": "standard",
+ "seconds": 479.3158605729999,
+ "results": [
+  {
+   "kind": "route",
+   "name": "Delivery route, 3 stops",
+   "unit": "km",
+   "seed": 0,
+   "qubits": 9,
+   "optimum": 25.98,
+   "optimal_solution": "Dark store \u2192 Agara \u2192 Domlur \u2192 Madiwala \u2192 back, 26.0 km",
+   "brute_force_seconds": 2.2492999960377347e-05,
+   "random": {
+    "p_opt": 0.00390625,
+    "p_feasible": 0.01171875,
+    "shots99": 1177.0
+   },
+   "heuristic": {
+    "objective": 25.98,
+    "seconds": 0.0001924729999700503,
+    "solution": "Dark store \u2192 Madiwala \u2192 Domlur \u2192 Agara \u2192 back, 26.0 km",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 25.98,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 0.390625,
+    "seconds": 0.1539189320000105,
+    "runs99": 10.0,
+    "seconds99": 0.02404983312500164
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.03671383726121872,
+     "p_feasible": 0.10793386992334142,
+     "shots99": 124.0,
+     "advantage_over_random": 9.398742338871992,
+     "best_of_shots": 25.98,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 363,
+     "train_seconds": 0.04489058800004386,
+     "angles": [
+      1.2786,
+      2.7294
+     ],
+     "gates": {
+      "qubits": 9,
+      "zz_terms": 30,
+      "cnots": 60,
+      "single_qubit": 57
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.09052075629515774,
+     "p_feasible": 0.25809218520138233,
+     "shots99": 49.0,
+     "advantage_over_random": 23.17331361156038,
+     "best_of_shots": 25.98,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 605,
+     "train_seconds": 0.10807416300008299,
+     "angles": [
+      1.1885,
+      3.7104,
+      2.6596,
+      2.9124
+     ],
+     "gates": {
+      "qubits": 9,
+      "zz_terms": 30,
+      "cnots": 120,
+      "single_qubit": 105
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.14878532635364372,
+     "p_feasible": 0.4293854718100575,
+     "shots99": 29.0,
+     "advantage_over_random": 38.08904354653279,
+     "best_of_shots": 25.98,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 990,
+     "train_seconds": 0.23171546200001103,
+     "angles": [
+      0.9762,
+      2.447,
+      4.3154,
+      2.6456,
+      2.8732,
+      2.9475
+     ],
+     "gates": {
+      "qubits": 9,
+      "zz_terms": 30,
+      "cnots": 180,
+      "single_qubit": 153
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.06100767023767559,
+     "p_feasible": 0.1758518954242286,
+     "shots99": 74.0,
+     "advantage_over_random": 15.61796358084495,
+     "best_of_shots": 25.98,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 363,
+     "train_seconds": 0.0390265679999402,
+     "angles": [
+      3.4774,
+      2.0033
+     ],
+     "gates": {
+      "qubits": 9,
+      "zz_terms": 30,
+      "cnots": 60,
+      "single_qubit": 57
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.029136447163292552,
+     "p_feasible": 0.08631289642008338,
+     "shots99": 156.0,
+     "advantage_over_random": 7.458930473802893,
+     "best_of_shots": 25.98,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 554,
+     "train_seconds": 0.08313802199995735,
+     "angles": [
+      4.2152,
+      3.4896,
+      2.4083,
+      2.2543
+     ],
+     "gates": {
+      "qubits": 9,
+      "zz_terms": 30,
+      "cnots": 120,
+      "single_qubit": 105
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.07779388052549527,
+     "p_feasible": 0.23102750308210215,
+     "shots99": 57.0,
+     "advantage_over_random": 19.91523341452679,
+     "best_of_shots": 25.98,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1018,
+     "train_seconds": 0.23189718200001153,
+     "angles": [
+      3.8759,
+      3.5692,
+      5.7899,
+      2.2533,
+      2.3193,
+      2.7274
+     ],
+     "gates": {
+      "qubits": 9,
+      "zz_terms": 30,
+      "cnots": 180,
+      "single_qubit": 153
+     }
+    }
+   ]
+  },
+  {
+   "kind": "route",
+   "name": "Delivery route, 3 stops",
+   "unit": "km",
+   "seed": 1,
+   "qubits": 9,
+   "optimum": 16.35,
+   "optimal_solution": "Dark store \u2192 Wilson Garden \u2192 Jayanagar \u2192 BTM Layout \u2192 back, 16.4 km",
+   "brute_force_seconds": 1.2454000057005032e-05,
+   "random": {
+    "p_opt": 0.00390625,
+    "p_feasible": 0.01171875,
+    "shots99": 1177.0
+   },
+   "heuristic": {
+    "objective": 16.35,
+    "seconds": 0.0001551230000131909,
+    "solution": "Dark store \u2192 Wilson Garden \u2192 Jayanagar \u2192 BTM Layout \u2192 back, 16.4 km",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 16.35,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 0.4375,
+    "seconds": 0.16470159499999681,
+    "runs99": 9.0,
+    "seconds99": 0.023161161796874552
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.03535221912720671,
+     "p_feasible": 0.10207264590294458,
+     "shots99": 128.0,
+     "advantage_over_random": 9.050168096564917,
+     "best_of_shots": 16.35,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 367,
+     "train_seconds": 0.04726738099998329,
+     "angles": [
+      1.2977,
+      2.7234
+     ],
+     "gates": {
+      "qubits": 9,
+      "zz_terms": 30,
+      "cnots": 60,
+      "single_qubit": 57
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.0777984001413785,
+     "p_feasible": 0.214208364524751,
+     "shots99": 57.0,
+     "advantage_over_random": 19.916390436192895,
+     "best_of_shots": 16.35,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 627,
+     "train_seconds": 0.11426738199997999,
+     "angles": [
+      1.1784,
+      3.6982,
+      2.6595,
+      2.9261
+     ],
+     "gates": {
+      "qubits": 9,
+      "zz_terms": 30,
+      "cnots": 120,
+      "single_qubit": 105
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.14805782102806914,
+     "p_feasible": 0.41331636804692357,
+     "shots99": 29.0,
+     "advantage_over_random": 37.9028021831857,
+     "best_of_shots": 16.35,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1030,
+     "train_seconds": 0.2583562710000251,
+     "angles": [
+      1.0165,
+      2.7034,
+      4.9453,
+      2.6542,
+      2.874,
+      2.9508
+     ],
+     "gates": {
+      "qubits": 9,
+      "zz_terms": 30,
+      "cnots": 180,
+      "single_qubit": 153
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.056800345535650096,
+     "p_feasible": 0.17472760395395973,
+     "shots99": 79.0,
+     "advantage_over_random": 14.540888457126425,
+     "best_of_shots": 16.35,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 365,
+     "train_seconds": 0.050086088999933054,
+     "angles": [
+      3.5254,
+      2.0009
+     ],
+     "gates": {
+      "qubits": 9,
+      "zz_terms": 30,
+      "cnots": 60,
+      "single_qubit": 57
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.03604970964525517,
+     "p_feasible": 0.10763073672287615,
+     "shots99": 126.0,
+     "advantage_over_random": 9.228725669185323,
+     "best_of_shots": 16.35,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 577,
+     "train_seconds": 0.11047905999998875,
+     "angles": [
+      4.607,
+      4.4369,
+      2.3526,
+      2.2066
+     ],
+     "gates": {
+      "qubits": 9,
+      "zz_terms": 30,
+      "cnots": 120,
+      "single_qubit": 105
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.10269759398639827,
+     "p_feasible": 0.2919657080728506,
+     "shots99": 43.0,
+     "advantage_over_random": 26.290584060517958,
+     "best_of_shots": 16.35,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 932,
+     "train_seconds": 0.23849235000000135,
+     "angles": [
+      2.8841,
+      5.9141,
+      4.5681,
+      2.0149,
+      2.1511,
+      1.9893
+     ],
+     "gates": {
+      "qubits": 9,
+      "zz_terms": 30,
+      "cnots": 180,
+      "single_qubit": 153
+     }
+    }
+   ]
+  },
+  {
+   "kind": "route",
+   "name": "Delivery route, 3 stops",
+   "unit": "km",
+   "seed": 2,
+   "qubits": 9,
+   "optimum": 18.98,
+   "optimal_solution": "Dark store \u2192 Wilson Garden \u2192 BTM Layout \u2192 Adugodi \u2192 back, 19.0 km",
+   "brute_force_seconds": 1.5179000001808163e-05,
+   "random": {
+    "p_opt": 0.00390625,
+    "p_feasible": 0.01171875,
+    "shots99": 1177.0
+   },
+   "heuristic": {
+    "objective": 18.98,
+    "seconds": 0.00016348899998774868,
+    "solution": "Dark store \u2192 Wilson Garden \u2192 BTM Layout \u2192 Adugodi \u2192 back, 19.0 km",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 18.98,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 0.40625,
+    "seconds": 0.14753583699996398,
+    "runs99": 9.0,
+    "seconds99": 0.020747227078119934
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.034400679299905576,
+     "p_feasible": 0.10222748469440587,
+     "shots99": 132.0,
+     "advantage_over_random": 8.806573900775827,
+     "best_of_shots": 18.98,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 376,
+     "train_seconds": 0.04325833799998691,
+     "angles": [
+      1.2926,
+      2.7261
+     ],
+     "gates": {
+      "qubits": 9,
+      "zz_terms": 30,
+      "cnots": 60,
+      "single_qubit": 57
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.07526481033741131,
+     "p_feasible": 0.2211750554673054,
+     "shots99": 59.0,
+     "advantage_over_random": 19.267791446377295,
+     "best_of_shots": 18.98,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 603,
+     "train_seconds": 0.09551882799996747,
+     "angles": [
+      1.1835,
+      3.7344,
+      2.6606,
+      2.9233
+     ],
+     "gates": {
+      "qubits": 9,
+      "zz_terms": 30,
+      "cnots": 120,
+      "single_qubit": 105
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.1400414873924117,
+     "p_feasible": 0.4101449529543252,
+     "shots99": 31.0,
+     "advantage_over_random": 35.8506207724574,
+     "best_of_shots": 18.98,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 950,
+     "train_seconds": 0.21427412700006698,
+     "angles": [
+      1.004,
+      2.6229,
+      4.7806,
+      2.6525,
+      2.8742,
+      2.9499
+     ],
+     "gates": {
+      "qubits": 9,
+      "zz_terms": 30,
+      "cnots": 180,
+      "single_qubit": 153
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.05525208465693886,
+     "p_feasible": 0.17182990472301285,
+     "shots99": 82.0,
+     "advantage_over_random": 14.144533672176347,
+     "best_of_shots": 18.98,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 378,
+     "train_seconds": 0.04687634200001867,
+     "angles": [
+      3.5061,
+      1.9962
+     ],
+     "gates": {
+      "qubits": 9,
+      "zz_terms": 30,
+      "cnots": 60,
+      "single_qubit": 57
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.035352510743599616,
+     "p_feasible": 0.10419875960271904,
+     "shots99": 128.0,
+     "advantage_over_random": 9.050242750361502,
+     "best_of_shots": 18.98,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 622,
+     "train_seconds": 0.10800350099998468,
+     "angles": [
+      4.5931,
+      4.4523,
+      2.3428,
+      2.2031
+     ],
+     "gates": {
+      "qubits": 9,
+      "zz_terms": 30,
+      "cnots": 120,
+      "single_qubit": 105
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.10659379574475686,
+     "p_feasible": 0.3244582767769011,
+     "shots99": 41.0,
+     "advantage_over_random": 27.288011710657756,
+     "best_of_shots": 18.98,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 928,
+     "train_seconds": 0.23805846799996289,
+     "angles": [
+      2.7991,
+      5.7674,
+      4.5366,
+      2.1047,
+      1.977,
+      1.9383
+     ],
+     "gates": {
+      "qubits": 9,
+      "zz_terms": 30,
+      "cnots": 180,
+      "single_qubit": 153
+     }
+    }
+   ]
+  },
+  {
+   "kind": "route",
+   "name": "Delivery route, 4 stops",
+   "unit": "km",
+   "seed": 0,
+   "qubits": 16,
+   "optimum": 26.09,
+   "optimal_solution": "Dark store \u2192 Wilson Garden \u2192 Madiwala \u2192 Domlur \u2192 Agara \u2192 back, 26.1 km",
+   "brute_force_seconds": 7.285399999545916e-05,
+   "random": {
+    "p_opt": 3.0517578125e-05,
+    "p_feasible": 0.0003662109375,
+    "shots99": 150900.0
+   },
+   "heuristic": {
+    "objective": 26.09,
+    "seconds": 0.00025079499994262733,
+    "solution": "Dark store \u2192 Wilson Garden \u2192 Madiwala \u2192 Domlur \u2192 Agara \u2192 back, 26.1 km",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 26.09,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 0.125,
+    "seconds": 0.2313236139999617,
+    "runs99": 35.0,
+    "seconds99": 0.12650510140622906
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.0020390533713029123,
+     "p_feasible": 0.023551151368951903,
+     "shots99": 2257.0,
+     "advantage_over_random": 66.81570087085383,
+     "best_of_shots": 26.09,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 382,
+     "train_seconds": 3.425290480000058,
+     "angles": [
+      1.96,
+      2.6718
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 84,
+      "cnots": 168,
+      "single_qubit": 132
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.004980761008036401,
+     "p_feasible": 0.05508037493768424,
+     "shots99": 923.0,
+     "advantage_over_random": 163.20957671133678,
+     "best_of_shots": 26.09,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 753,
+     "train_seconds": 10.405241721000039,
+     "angles": [
+      1.5552,
+      5.0342,
+      2.6374,
+      2.9682
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 84,
+      "cnots": 336,
+      "single_qubit": 248
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.014820329983384166,
+     "p_feasible": 0.16313082997360565,
+     "shots99": 309.0,
+     "advantage_over_random": 485.63257289553235,
+     "best_of_shots": 26.09,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1349,
+     "train_seconds": 27.802861661000065,
+     "angles": [
+      1.4124,
+      3.9318,
+      9.8383,
+      2.6112,
+      2.9005,
+      2.9617
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 84,
+      "cnots": 504,
+      "single_qubit": 364
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.002471145175332334,
+     "p_feasible": 0.028366197625982276,
+     "shots99": 1862.0,
+     "advantage_over_random": 80.97448510528992,
+     "best_of_shots": 26.09,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 403,
+     "train_seconds": 4.235920445000033,
+     "angles": [
+      2.6448,
+      2.7271
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 84,
+      "cnots": 168,
+      "single_qubit": 132
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.01041401560783432,
+     "p_feasible": 0.11870832254826169,
+     "shots99": 440.0,
+     "advantage_over_random": 341.246463437515,
+     "best_of_shots": 26.09,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 741,
+     "train_seconds": 11.08236261400009,
+     "angles": [
+      2.4274,
+      13.3247,
+      2.6053,
+      2.8477
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 84,
+      "cnots": 336,
+      "single_qubit": 248
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.024548345493278268,
+     "p_feasible": 0.27676724917818685,
+     "shots99": 186.0,
+     "advantage_over_random": 804.4001851237423,
+     "best_of_shots": 26.09,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1341,
+     "train_seconds": 29.52237882700001,
+     "angles": [
+      2.0722,
+      11.7359,
+      10.525,
+      2.5588,
+      2.7605,
+      2.9045
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 84,
+      "cnots": 504,
+      "single_qubit": 364
+     }
+    }
+   ]
+  },
+  {
+   "kind": "route",
+   "name": "Delivery route, 4 stops",
+   "unit": "km",
+   "seed": 1,
+   "qubits": 16,
+   "optimum": 21.72,
+   "optimal_solution": "Dark store \u2192 Agara \u2192 Domlur \u2192 Wilson Garden \u2192 HSR Layout \u2192 back, 21.7 km",
+   "brute_force_seconds": 6.952599994747288e-05,
+   "random": {
+    "p_opt": 3.0517578125e-05,
+    "p_feasible": 0.0003662109375,
+    "shots99": 150900.0
+   },
+   "heuristic": {
+    "objective": 21.72,
+    "seconds": 0.0003908459999593106,
+    "solution": "Dark store \u2192 HSR Layout \u2192 Wilson Garden \u2192 Domlur \u2192 Agara \u2192 back, 21.7 km",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 21.72,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 0.1875,
+    "seconds": 0.27507922100005544,
+    "runs99": 23.0,
+    "seconds99": 0.09885659504689492
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.0020043445519949007,
+     "p_feasible": 0.023025805343427602,
+     "shots99": 2296.0,
+     "advantage_over_random": 65.6783622797689,
+     "best_of_shots": 21.72,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 375,
+     "train_seconds": 3.256268997999996,
+     "angles": [
+      1.9712,
+      2.6697
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 84,
+      "cnots": 168,
+      "single_qubit": 132
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.004591802579411248,
+     "p_feasible": 0.050329054541344856,
+     "shots99": 1001.0,
+     "advantage_over_random": 150.46418692214777,
+     "best_of_shots": 21.72,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 682,
+     "train_seconds": 8.89377733799995,
+     "angles": [
+      1.5331,
+      4.8607,
+      2.6386,
+      2.9684
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 84,
+      "cnots": 336,
+      "single_qubit": 248
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.014530441082248234,
+     "p_feasible": 0.15705227267701682,
+     "shots99": 315.0,
+     "advantage_over_random": 476.13349338311014,
+     "best_of_shots": 21.72,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1364,
+     "train_seconds": 28.165195788000005,
+     "angles": [
+      1.4349,
+      4.0406,
+      10.2896,
+      2.6119,
+      2.9018,
+      2.9635
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 84,
+      "cnots": 504,
+      "single_qubit": 364
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.0023962226613079467,
+     "p_feasible": 0.027397488946233166,
+     "shots99": 1920.0,
+     "advantage_over_random": 78.5194241657388,
+     "best_of_shots": 21.72,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 384,
+     "train_seconds": 4.124972200999991,
+     "angles": [
+      2.627,
+      2.7282
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 84,
+      "cnots": 168,
+      "single_qubit": 132
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.010600908126723022,
+     "p_feasible": 0.12055301653958503,
+     "shots99": 433.0,
+     "advantage_over_random": 347.37055749646,
+     "best_of_shots": 21.72,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 698,
+     "train_seconds": 10.598495239000044,
+     "angles": [
+      2.5127,
+      13.9446,
+      2.6152,
+      2.8417
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 84,
+      "cnots": 336,
+      "single_qubit": 248
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.026060783965228287,
+     "p_feasible": 0.2859693691162254,
+     "shots99": 175.0,
+     "advantage_over_random": 853.9597689726005,
+     "best_of_shots": 21.72,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1153,
+     "train_seconds": 24.402953421000007,
+     "angles": [
+      2.0953,
+      12.1522,
+      10.6023,
+      2.5597,
+      2.7602,
+      2.9023
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 84,
+      "cnots": 504,
+      "single_qubit": 364
+     }
+    }
+   ]
+  },
+  {
+   "kind": "route",
+   "name": "Delivery route, 4 stops",
+   "unit": "km",
+   "seed": 2,
+   "qubits": 16,
+   "optimum": 22.0,
+   "optimal_solution": "Dark store \u2192 Adugodi \u2192 BTM Layout \u2192 Domlur \u2192 Bellandur \u2192 back, 22.0 km",
+   "brute_force_seconds": 4.27890000764819e-05,
+   "random": {
+    "p_opt": 3.0517578125e-05,
+    "p_feasible": 0.0003662109375,
+    "shots99": 150900.0
+   },
+   "heuristic": {
+    "objective": 22.0,
+    "seconds": 0.0003540220000104455,
+    "solution": "Dark store \u2192 Bellandur \u2192 Domlur \u2192 BTM Layout \u2192 Adugodi \u2192 back, 22.0 km",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 22.0,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 0.09375,
+    "seconds": 0.2821659640000007,
+    "runs99": 47.0,
+    "seconds99": 0.20721562981250052
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.001964442016243528,
+     "p_feasible": 0.02255962988777164,
+     "shots99": 2342.0,
+     "advantage_over_random": 64.37083598826793,
+     "best_of_shots": 22.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 374,
+     "train_seconds": 3.3456174960000453,
+     "angles": [
+      1.9795,
+      2.6681
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 84,
+      "cnots": 168,
+      "single_qubit": 132
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.004274956893132106,
+     "p_feasible": 0.04702049125690293,
+     "shots99": 1075.0,
+     "advantage_over_random": 140.08178747415286,
+     "best_of_shots": 22.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 717,
+     "train_seconds": 9.57833671200001,
+     "angles": [
+      1.5195,
+      4.7554,
+      2.6392,
+      2.968
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 84,
+      "cnots": 336,
+      "single_qubit": 248
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.01383694372333324,
+     "p_feasible": 0.15033937519938118,
+     "shots99": 331.0,
+     "advantage_over_random": 453.4089719261836,
+     "best_of_shots": 22.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1408,
+     "train_seconds": 44.111770792000016,
+     "angles": [
+      1.448,
+      4.1057,
+      10.5946,
+      2.6125,
+      2.9026,
+      2.9649
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 84,
+      "cnots": 504,
+      "single_qubit": 364
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.002325934950465092,
+     "p_feasible": 0.026622200229990605,
+     "shots99": 1978.0,
+     "advantage_over_random": 76.21623645684014,
+     "best_of_shots": 22.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 400,
+     "train_seconds": 9.68600927500006,
+     "angles": [
+      2.6127,
+      2.7289
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 84,
+      "cnots": 168,
+      "single_qubit": 132
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.010465510998430672,
+     "p_feasible": 0.11988611398259423,
+     "shots99": 438.0,
+     "advantage_over_random": 342.93386439657627,
+     "best_of_shots": 22.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 733,
+     "train_seconds": 24.376354939000066,
+     "angles": [
+      2.5543,
+      14.2765,
+      2.6211,
+      2.8389
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 84,
+      "cnots": 336,
+      "single_qubit": 248
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.02625875307382315,
+     "p_feasible": 0.2867667986012319,
+     "shots99": 174.0,
+     "advantage_over_random": 860.446820723037,
+     "best_of_shots": 22.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1124,
+     "train_seconds": 39.50941795599999,
+     "angles": [
+      2.1056,
+      12.3841,
+      10.664,
+      2.5602,
+      2.7624,
+      2.9037
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 84,
+      "cnots": 504,
+      "single_qubit": 364
+     }
+    }
+   ]
+  },
+  {
+   "kind": "timetable",
+   "name": "Exam timetable, 4 exams \u00d7 3 slots",
+   "unit": "students with a clash",
+   "seed": 0,
+   "qubits": 12,
+   "optimum": 0.0,
+   "optimal_solution": "slot 1: OS, CN, DSA; slot 2: DBMS; slot 3:  (0 students clash)",
+   "brute_force_seconds": 2.0605000031537202e-05,
+   "random": {
+    "p_opt": 0.0087890625,
+    "p_feasible": 0.019775390625,
+    "shots99": 522.0
+   },
+   "heuristic": {
+    "objective": 0.0,
+    "seconds": 0.00013924099994255812,
+    "solution": "slot 1: DBMS, OS; slot 2: CN, DSA; slot 3:  (0 students clash)",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 0.0,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 1.0,
+    "seconds": 0.22101905500005614,
+    "runs99": 1.0,
+    "seconds99": 0.003453422734375877
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.007624409273489453,
+     "p_feasible": 0.016408699259279284,
+     "shots99": 602.0,
+     "advantage_over_random": 0.8674883440059111,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 339,
+     "train_seconds": 0.17237127199996394,
+     "angles": [
+      0.9069,
+      1.437
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 18,
+      "cnots": 36,
+      "single_qubit": 54
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.14441425504277514,
+     "p_feasible": 0.29124439619941433,
+     "shots99": 30.0,
+     "advantage_over_random": 16.431133018200192,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 565,
+     "train_seconds": 0.38362352399997235,
+     "angles": [
+      1.3142,
+      0.7255,
+      1.2286,
+      1.5237
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 18,
+      "cnots": 72,
+      "single_qubit": 96
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.2893133200417928,
+     "p_feasible": 0.8720574354814877,
+     "shots99": 14.0,
+     "advantage_over_random": 32.9174266358662,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1194,
+     "train_seconds": 1.195004057999995,
+     "angles": [
+      2.3544,
+      1.5336,
+      0.9672,
+      2.112,
+      0.8535,
+      1.8347
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 18,
+      "cnots": 108,
+      "single_qubit": 138
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.10002373343441626,
+     "p_feasible": 0.20451918195116897,
+     "shots99": 44.0,
+     "advantage_over_random": 11.380478115204694,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 351,
+     "train_seconds": 0.16859320000003208,
+     "angles": [
+      3.8049,
+      0.7944
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 18,
+      "cnots": 36,
+      "single_qubit": 54
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.11339574096797175,
+     "p_feasible": 0.3893667526507276,
+     "shots99": 39.0,
+     "advantage_over_random": 12.901915416800342,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 470,
+     "train_seconds": 0.29408988900001987,
+     "angles": [
+      2.6732,
+      3.2495,
+      0.8616,
+      1.0423
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 18,
+      "cnots": 72,
+      "single_qubit": 96
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.10355657659048009,
+     "p_feasible": 0.30362001992782406,
+     "shots99": 43.0,
+     "advantage_over_random": 11.782437158739068,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 614,
+     "train_seconds": 0.49062954900000477,
+     "angles": [
+      2.8509,
+      2.7991,
+      3.2746,
+      0.8199,
+      1.017,
+      1.116
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 18,
+      "cnots": 108,
+      "single_qubit": 138
+     }
+    }
+   ]
+  },
+  {
+   "kind": "timetable",
+   "name": "Exam timetable, 4 exams \u00d7 3 slots",
+   "unit": "students with a clash",
+   "seed": 1,
+   "qubits": 12,
+   "optimum": 0.0,
+   "optimal_solution": "slot 1: OS, DSA; slot 2: CN; slot 3: DBMS (0 students clash)",
+   "brute_force_seconds": 1.6923999965001713e-05,
+   "random": {
+    "p_opt": 0.0029296875,
+    "p_feasible": 0.019775390625,
+    "shots99": 1570.0
+   },
+   "heuristic": {
+    "objective": 0.0,
+    "seconds": 9.932599994044722e-05,
+    "solution": "slot 1: CN; slot 2: DBMS, DSA; slot 3: OS (0 students clash)",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 0.0,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 1.0,
+    "seconds": 0.2016107509999756,
+    "runs99": 1.0,
+    "seconds99": 0.003150167984374619
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.0028057504200250574,
+     "p_feasible": 0.017993824540079226,
+     "shots99": 1640.0,
+     "advantage_over_random": 0.9576961433685529,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 345,
+     "train_seconds": 0.138644179000039,
+     "angles": [
+      0.7961,
+      1.4559
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 24,
+      "cnots": 48,
+      "single_qubit": 60
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.05165940717454861,
+     "p_feasible": 0.29609987581921937,
+     "shots99": 87.0,
+     "advantage_over_random": 17.633077648912593,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 616,
+     "train_seconds": 0.3562882930000342,
+     "angles": [
+      1.337,
+      0.723,
+      1.223,
+      1.5257
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 24,
+      "cnots": 96,
+      "single_qubit": 108
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.17298183068231004,
+     "p_feasible": 0.9651979732190379,
+     "shots99": 25.0,
+     "advantage_over_random": 59.04446487289516,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1544,
+     "train_seconds": 1.3840531050000209,
+     "angles": [
+      1.2176,
+      3.4561,
+      0.8445,
+      2.7512,
+      1.5269,
+      1.3848
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 24,
+      "cnots": 144,
+      "single_qubit": 156
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.03345402078596063,
+     "p_feasible": 0.21407778299702848,
+     "shots99": 136.0,
+     "advantage_over_random": 11.418972428274563,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 348,
+     "train_seconds": 0.17400975800001106,
+     "angles": [
+      3.7819,
+      0.7942
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 24,
+      "cnots": 48,
+      "single_qubit": 60
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.056231142397017986,
+     "p_feasible": 0.5337582163823401,
+     "shots99": 80.0,
+     "advantage_over_random": 19.193563271515472,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 526,
+     "train_seconds": 0.3424987070000043,
+     "angles": [
+      2.7154,
+      3.185,
+      0.7795,
+      1.034
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 24,
+      "cnots": 96,
+      "single_qubit": 108
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.10344917732041514,
+     "p_feasible": 0.581123459919694,
+     "shots99": 43.0,
+     "advantage_over_random": 35.31065252536837,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 698,
+     "train_seconds": 0.5568294749999723,
+     "angles": [
+      2.6522,
+      2.3159,
+      2.6584,
+      0.8179,
+      1.0548,
+      1.1459
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 24,
+      "cnots": 144,
+      "single_qubit": 156
+     }
+    }
+   ]
+  },
+  {
+   "kind": "timetable",
+   "name": "Exam timetable, 4 exams \u00d7 3 slots",
+   "unit": "students with a clash",
+   "seed": 2,
+   "qubits": 12,
+   "optimum": 0.0,
+   "optimal_solution": "slot 1: OS, DSA; slot 2: DBMS, CN; slot 3:  (0 students clash)",
+   "brute_force_seconds": 1.6661000017847982e-05,
+   "random": {
+    "p_opt": 0.005859375,
+    "p_feasible": 0.019775390625,
+    "shots99": 784.0
+   },
+   "heuristic": {
+    "objective": 0.0,
+    "seconds": 0.00010116300006757228,
+    "solution": "slot 1: OS, DSA; slot 2: DBMS, CN; slot 3:  (0 students clash)",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 0.0,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 1.0,
+    "seconds": 0.2076707420000048,
+    "runs99": 1.0,
+    "seconds99": 0.003244855343750075
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.005301537811939359,
+     "p_feasible": 0.01704400757933287,
+     "shots99": 867.0,
+     "advantage_over_random": 0.9047957865709839,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 337,
+     "train_seconds": 0.13705689999994775,
+     "angles": [
+      0.8646,
+      1.444
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 21,
+      "cnots": 42,
+      "single_qubit": 57
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.09907959146883293,
+     "p_feasible": 0.2939523811854391,
+     "shots99": 45.0,
+     "advantage_over_random": 16.90958361068082,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 545,
+     "train_seconds": 0.2910779530000127,
+     "angles": [
+      1.3237,
+      0.7252,
+      1.2264,
+      1.5244
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 21,
+      "cnots": 84,
+      "single_qubit": 102
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.15084501897179076,
+     "p_feasible": 0.4485903745239031,
+     "shots99": 29.0,
+     "advantage_over_random": 25.74421657118562,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1341,
+     "train_seconds": 1.158457422999959,
+     "angles": [
+      -1.4218,
+      1.7831,
+      1.8133,
+      1.6054,
+      1.3102,
+      1.3116
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 21,
+      "cnots": 126,
+      "single_qubit": 147
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.06884902874992496,
+     "p_feasible": 0.21302005805279256,
+     "shots99": 65.0,
+     "advantage_over_random": 11.750234239987194,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 348,
+     "train_seconds": 0.16097844900002656,
+     "angles": [
+      3.7962,
+      0.7931
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 21,
+      "cnots": 42,
+      "single_qubit": 57
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.10168990848696202,
+     "p_feasible": 0.47937589202697095,
+     "shots99": 43.0,
+     "advantage_over_random": 17.355077715108184,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 460,
+     "train_seconds": 0.24518201700004738,
+     "angles": [
+      2.6575,
+      3.0713,
+      0.7972,
+      1.0671
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 21,
+      "cnots": 84,
+      "single_qubit": 102
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.10634653664163624,
+     "p_feasible": 0.38599614852405456,
+     "shots99": 41.0,
+     "advantage_over_random": 18.149808920172585,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 599,
+     "train_seconds": 0.39938399000004665,
+     "angles": [
+      2.6575,
+      2.6098,
+      3.0372,
+      0.7884,
+      0.9943,
+      1.1382
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 21,
+      "cnots": 126,
+      "single_qubit": 147
+     }
+    }
+   ]
+  },
+  {
+   "kind": "timetable",
+   "name": "Exam timetable, 5 exams \u00d7 3 slots",
+   "unit": "students with a clash",
+   "seed": 0,
+   "qubits": 15,
+   "optimum": 0.0,
+   "optimal_solution": "slot 1: OS, CN, TOC; slot 2: DSA; slot 3: DBMS (0 students clash)",
+   "brute_force_seconds": 5.9527999951569655e-05,
+   "random": {
+    "p_opt": 0.0010986328125,
+    "p_feasible": 0.007415771484375,
+    "shots99": 4190.0
+   },
+   "heuristic": {
+    "objective": 0.0,
+    "seconds": 0.00011914899994280859,
+    "solution": "slot 1: OS, DSA; slot 2: CN, TOC; slot 3: DBMS (0 students clash)",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 0.0,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 1.0,
+    "seconds": 0.1979908289999912,
+    "runs99": 1.0,
+    "seconds99": 0.0030936067031248626
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.0009224957124710738,
+     "p_feasible": 0.0058869799770098034,
+     "shots99": 4990.0,
+     "advantage_over_random": 0.839676097395893,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 336,
+     "train_seconds": 1.1878777169999921,
+     "angles": [
+      1.0116,
+      1.4374
+     ],
+     "gates": {
+      "qubits": 15,
+      "zz_terms": 27,
+      "cnots": 54,
+      "single_qubit": 72
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.036750195773635266,
+     "p_feasible": 0.2152703216726492,
+     "shots99": 123.0,
+     "advantage_over_random": 33.45084486418001,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 586,
+     "train_seconds": 2.973580922999986,
+     "angles": [
+      1.4686,
+      0.8048,
+      1.228,
+      1.5254
+     ],
+     "gates": {
+      "qubits": 15,
+      "zz_terms": 27,
+      "cnots": 108,
+      "single_qubit": 129
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.09040132952811122,
+     "p_feasible": 0.8925354811340982,
+     "shots99": 49.0,
+     "advantage_over_random": 82.2852990549208,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1306,
+     "train_seconds": 12.370678152999972,
+     "angles": [
+      2.7181,
+      1.6842,
+      0.9319,
+      2.1005,
+      0.7874,
+      1.9028
+     ],
+     "gates": {
+      "qubits": 15,
+      "zz_terms": 27,
+      "cnots": 162,
+      "single_qubit": 186
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.0011895681997972497,
+     "p_feasible": 0.007835828601389027,
+     "shots99": 3869.0,
+     "advantage_over_random": 1.082771410304341,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 342,
+     "train_seconds": 1.3930968990000565,
+     "angles": [
+      0.3394,
+      1.4536
+     ],
+     "gates": {
+      "qubits": 15,
+      "zz_terms": 27,
+      "cnots": 54,
+      "single_qubit": 72
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.09595764930733397,
+     "p_feasible": 0.5222352710367597,
+     "shots99": 46.0,
+     "advantage_over_random": 87.3427847917422,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 632,
+     "train_seconds": 3.889231361000043,
+     "angles": [
+      2.9891,
+      -0.6658,
+      0.4098,
+      2.386
+     ],
+     "gates": {
+      "qubits": 15,
+      "zz_terms": 27,
+      "cnots": 108,
+      "single_qubit": 129
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.06782655214129064,
+     "p_feasible": 0.42938755522580413,
+     "shots99": 66.0,
+     "advantage_over_random": 61.737235015717,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1403,
+     "train_seconds": 15.604800434000026,
+     "angles": [
+      2.2933,
+      2.3361,
+      0.1866,
+      0.2501,
+      -0.165,
+      4.0368
+     ],
+     "gates": {
+      "qubits": 15,
+      "zz_terms": 27,
+      "cnots": 162,
+      "single_qubit": 186
+     }
+    }
+   ]
+  },
+  {
+   "kind": "timetable",
+   "name": "Exam timetable, 5 exams \u00d7 3 slots",
+   "unit": "students with a clash",
+   "seed": 1,
+   "qubits": 15,
+   "optimum": 0.0,
+   "optimal_solution": "slot 1: TOC; slot 2: DBMS, DSA; slot 3: OS, CN (0 students clash)",
+   "brute_force_seconds": 3.877899996496126e-05,
+   "random": {
+    "p_opt": 0.00018310546875,
+    "p_feasible": 0.007415771484375,
+    "shots99": 25149.0
+   },
+   "heuristic": {
+    "objective": 0.0,
+    "seconds": 0.00015532899999470828,
+    "solution": "slot 1: DBMS, DSA; slot 2: TOC; slot 3: OS, CN (0 students clash)",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 0.0,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 0.9375,
+    "seconds": 0.32825959600006627,
+    "runs99": 2.0,
+    "seconds99": 0.01025811237500207
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.0001643626641751794,
+     "p_feasible": 0.006257502002534509,
+     "shots99": 28017.0,
+     "advantage_over_random": 0.8976392966153798,
+     "best_of_shots": 8.0,
+     "best_of_shots_gap": 8.0,
+     "shots": 1000,
+     "evaluations": 338,
+     "train_seconds": 1.2897454159999597,
+     "angles": [
+      0.9505,
+      1.4466
+     ],
+     "gates": {
+      "qubits": 15,
+      "zz_terms": 36,
+      "cnots": 72,
+      "single_qubit": 81
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.006400729648364505,
+     "p_feasible": 0.2181066119312991,
+     "shots99": 718.0,
+     "advantage_over_random": 34.95651818626802,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 580,
+     "train_seconds": 2.998914227,
+     "angles": [
+      1.4816,
+      0.8029,
+      1.2251,
+      1.5265
+     ],
+     "gates": {
+      "qubits": 15,
+      "zz_terms": 36,
+      "cnots": 144,
+      "single_qubit": 147
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.010918833427270892,
+     "p_feasible": 0.373922968730459,
+     "shots99": 420.0,
+     "advantage_over_random": 59.631388957468765,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1181,
+     "train_seconds": 9.448059259999923,
+     "angles": [
+      -1.5926,
+      2.0117,
+      2.0396,
+      1.6039,
+      1.3076,
+      1.3119
+     ],
+     "gates": {
+      "qubits": 15,
+      "zz_terms": 36,
+      "cnots": 216,
+      "single_qubit": 213
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.00019595480898563825,
+     "p_feasible": 0.007758763451942683,
+     "shots99": 23499.0,
+     "advantage_over_random": 1.0701745301402323,
+     "best_of_shots": 49.0,
+     "best_of_shots_gap": 49.0,
+     "shots": 1000,
+     "evaluations": 344,
+     "train_seconds": 1.2128166840000176,
+     "angles": [
+      0.2954,
+      1.4689
+     ],
+     "gates": {
+      "qubits": 15,
+      "zz_terms": 36,
+      "cnots": 72,
+      "single_qubit": 81
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.016999608459170923,
+     "p_feasible": 0.528976798520272,
+     "shots99": 269.0,
+     "advantage_over_random": 92.84052833168546,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 605,
+     "train_seconds": 3.230616707000081,
+     "angles": [
+      3.0012,
+      -0.6738,
+      0.4135,
+      2.3824
+     ],
+     "gates": {
+      "qubits": 15,
+      "zz_terms": 36,
+      "cnots": 144,
+      "single_qubit": 147
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.015160199565236274,
+     "p_feasible": 0.6201971894080767,
+     "shots99": 302.0,
+     "advantage_over_random": 82.79490322561037,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1490,
+     "train_seconds": 13.91583958700005,
+     "angles": [
+      2.89,
+      2.4661,
+      -1.7937,
+      0.3055,
+      0.5011,
+      3.3443
+     ],
+     "gates": {
+      "qubits": 15,
+      "zz_terms": 36,
+      "cnots": 216,
+      "single_qubit": 213
+     }
+    }
+   ]
+  },
+  {
+   "kind": "timetable",
+   "name": "Exam timetable, 5 exams \u00d7 3 slots",
+   "unit": "students with a clash",
+   "seed": 2,
+   "qubits": 15,
+   "optimum": 0.0,
+   "optimal_solution": "slot 1: DBMS, CN, TOC; slot 2: DSA; slot 3: OS (0 students clash)",
+   "brute_force_seconds": 4.3079999954898085e-05,
+   "random": {
+    "p_opt": 0.00054931640625,
+    "p_feasible": 0.007415771484375,
+    "shots99": 8382.0
+   },
+   "heuristic": {
+    "objective": 0.0,
+    "seconds": 0.00015340199990987458,
+    "solution": "slot 1: CN, DSA; slot 2: OS; slot 3: DBMS, TOC (0 students clash)",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 0.0,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 1.0,
+    "seconds": 0.2774306119999892,
+    "runs99": 1.0,
+    "seconds99": 0.004334853312499831
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.00045228863890802253,
+     "p_feasible": 0.005784711237927346,
+     "shots99": 10180.0,
+     "advantage_over_random": 0.8233663399854491,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 340,
+     "train_seconds": 1.2649265530000093,
+     "angles": [
+      1.0279,
+      1.435
+     ],
+     "gates": {
+      "qubits": 15,
+      "zz_terms": 30,
+      "cnots": 60,
+      "single_qubit": 75
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.018249377485553685,
+     "p_feasible": 0.21484696601007985,
+     "shots99": 251.0,
+     "advantage_over_random": 33.22197785814573,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 583,
+     "train_seconds": 2.868067097999983,
+     "angles": [
+      1.4641,
+      0.8011,
+      1.2285,
+      1.526
+     ],
+     "gates": {
+      "qubits": 15,
+      "zz_terms": 30,
+      "cnots": 120,
+      "single_qubit": 135
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.07417851790704558,
+     "p_feasible": 0.9203528098368092,
+     "shots99": 60.0,
+     "advantage_over_random": 135.03787082100385,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1622,
+     "train_seconds": 16.176636476,
+     "angles": [
+      0.342,
+      1.4712,
+      4.4457,
+      2.1421,
+      1.1808,
+      1.7819
+     ],
+     "gates": {
+      "qubits": 15,
+      "zz_terms": 30,
+      "cnots": 180,
+      "single_qubit": 195
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.0005952073297750324,
+     "p_feasible": 0.00785310650884837,
+     "shots99": 7735.0,
+     "advantage_over_random": 1.08354187678157,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 345,
+     "train_seconds": 1.5344003830000474,
+     "angles": [
+      0.3389,
+      1.4543
+     ],
+     "gates": {
+      "qubits": 15,
+      "zz_terms": 30,
+      "cnots": 60,
+      "single_qubit": 75
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.048051547906640055,
+     "p_feasible": 0.5244933771670583,
+     "shots99": 94.0,
+     "advantage_over_random": 87.47517343359897,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 633,
+     "train_seconds": 3.9952731390000054,
+     "angles": [
+      2.9842,
+      -0.659,
+      0.4106,
+      2.3855
+     ],
+     "gates": {
+      "qubits": 15,
+      "zz_terms": 30,
+      "cnots": 120,
+      "single_qubit": 135
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.04549275265642564,
+     "p_feasible": 0.6136621896803476,
+     "shots99": 99.0,
+     "advantage_over_random": 82.8170288358753,
+     "best_of_shots": 0.0,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1412,
+     "train_seconds": 13.41531912000005,
+     "angles": [
+      3.054,
+      2.4706,
+      -1.6995,
+      0.3117,
+      0.45,
+      3.3753
+     ],
+     "gates": {
+      "qubits": 15,
+      "zz_terms": 30,
+      "cnots": 180,
+      "single_qubit": 195
+     }
+    }
+   ]
+  },
+  {
+   "kind": "split",
+   "name": "Rider split, 8 orders",
+   "unit": "km (sum of within-rider distances)",
+   "seed": 0,
+   "qubits": 8,
+   "optimum": 37.658,
+   "optimal_solution": "rider A: orders 1, 2, 6, 7; rider B: orders 3, 4, 5, 8 (37.7 km)",
+   "brute_force_seconds": 1.25619999380433e-05,
+   "random": {
+    "p_opt": 0.0078125,
+    "p_feasible": 0.2734375,
+    "shots99": 588.0
+   },
+   "heuristic": {
+    "objective": 37.658,
+    "seconds": 0.0007245049999937692,
+    "solution": "rider A: orders 1, 2, 6, 7; rider B: orders 3, 4, 5, 8 (37.7 km)",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 37.658,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 0.796875,
+    "seconds": 0.10765176500001417,
+    "runs99": 3.0,
+    "seconds99": 0.005046176484375664
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.020404033458997606,
+     "p_feasible": 0.6296709940404261,
+     "shots99": 224.0,
+     "advantage_over_random": 2.6117162827516935,
+     "best_of_shots": 37.658,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 345,
+     "train_seconds": 0.025529736999942543,
+     "angles": [
+      0.7783,
+      1.3382
+     ],
+     "gates": {
+      "qubits": 8,
+      "zz_terms": 28,
+      "cnots": 56,
+      "single_qubit": 44
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.03174584032250011,
+     "p_feasible": 0.980393375623041,
+     "shots99": 143.0,
+     "advantage_over_random": 4.063467561280014,
+     "best_of_shots": 37.658,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 645,
+     "train_seconds": 0.06936129600001095,
+     "angles": [
+      0.872,
+      3.6909,
+      1.3408,
+      1.4718
+     ],
+     "gates": {
+      "qubits": 8,
+      "zz_terms": 28,
+      "cnots": 112,
+      "single_qubit": 80
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.033493434423728166,
+     "p_feasible": 0.9833155717412332,
+     "shots99": 136.0,
+     "advantage_over_random": 4.287159606237205,
+     "best_of_shots": 37.658,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1103,
+     "train_seconds": 0.189455487000032,
+     "angles": [
+      0.8652,
+      3.2765,
+      3.4148,
+      1.3334,
+      1.4779,
+      1.5476
+     ],
+     "gates": {
+      "qubits": 8,
+      "zz_terms": 28,
+      "cnots": 168,
+      "single_qubit": 116
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.024040941915480077,
+     "p_feasible": 0.7505080259787815,
+     "shots99": 190.0,
+     "advantage_over_random": 3.07724056518145,
+     "best_of_shots": 37.658,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 362,
+     "train_seconds": 0.03768381600002613,
+     "angles": [
+      1.3699,
+      1.3629
+     ],
+     "gates": {
+      "qubits": 8,
+      "zz_terms": 28,
+      "cnots": 56,
+      "single_qubit": 44
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.03325582121863756,
+     "p_feasible": 0.9292817626132374,
+     "shots99": 137.0,
+     "advantage_over_random": 4.256745115985607,
+     "best_of_shots": 37.658,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 663,
+     "train_seconds": 0.09934280799996031,
+     "angles": [
+      0.848,
+      3.1226,
+      1.3061,
+      1.4548
+     ],
+     "gates": {
+      "qubits": 8,
+      "zz_terms": 28,
+      "cnots": 112,
+      "single_qubit": 80
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.05192062845881677,
+     "p_feasible": 0.7851812769266664,
+     "shots99": 87.0,
+     "advantage_over_random": 6.645840442728547,
+     "best_of_shots": 37.658,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1180,
+     "train_seconds": 0.29983964099994864,
+     "angles": [
+      1.1606,
+      2.6019,
+      2.7112,
+      1.3628,
+      1.2925,
+      1.3632
+     ],
+     "gates": {
+      "qubits": 8,
+      "zz_terms": 28,
+      "cnots": 168,
+      "single_qubit": 116
+     }
+    }
+   ]
+  },
+  {
+   "kind": "split",
+   "name": "Rider split, 8 orders",
+   "unit": "km (sum of within-rider distances)",
+   "seed": 1,
+   "qubits": 8,
+   "optimum": 27.719,
+   "optimal_solution": "rider A: orders 4, 5, 6, 8; rider B: orders 1, 2, 3, 7 (27.7 km)",
+   "brute_force_seconds": 1.8883000052483112e-05,
+   "random": {
+    "p_opt": 0.0078125,
+    "p_feasible": 0.2734375,
+    "shots99": 588.0
+   },
+   "heuristic": {
+    "objective": 27.719,
+    "seconds": 0.0012736520000089513,
+    "solution": "rider A: orders 1, 2, 3, 7; rider B: orders 4, 5, 6, 8 (27.7 km)",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 27.719,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 0.6875,
+    "seconds": 0.15489750400001867,
+    "runs99": 4.0,
+    "seconds99": 0.009681094000001167
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.019437419994700528,
+     "p_feasible": 0.6291561927000648,
+     "shots99": 235.0,
+     "advantage_over_random": 2.4879897593216675,
+     "best_of_shots": 27.719,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 340,
+     "train_seconds": 0.024309027000072092,
+     "angles": [
+      0.7771,
+      1.3385
+     ],
+     "gates": {
+      "qubits": 8,
+      "zz_terms": 28,
+      "cnots": 56,
+      "single_qubit": 44
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.030597463723672065,
+     "p_feasible": 0.9823914488879284,
+     "shots99": 149.0,
+     "advantage_over_random": 3.9164753566300243,
+     "best_of_shots": 27.719,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 650,
+     "train_seconds": 0.06896268600007716,
+     "angles": [
+      0.8717,
+      3.7273,
+      1.3417,
+      1.4731
+     ],
+     "gates": {
+      "qubits": 8,
+      "zz_terms": 28,
+      "cnots": 112,
+      "single_qubit": 80
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.03173534416667858,
+     "p_feasible": 0.9860565046870636,
+     "shots99": 143.0,
+     "advantage_over_random": 4.062124053334858,
+     "best_of_shots": 27.719,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1040,
+     "train_seconds": 0.14945510100005777,
+     "angles": [
+      0.8647,
+      3.323,
+      3.3933,
+      1.3344,
+      1.4801,
+      1.5496
+     ],
+     "gates": {
+      "qubits": 8,
+      "zz_terms": 28,
+      "cnots": 168,
+      "single_qubit": 116
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.023080340308475437,
+     "p_feasible": 0.7532278232328983,
+     "shots99": 198.0,
+     "advantage_over_random": 2.954283559484856,
+     "best_of_shots": 27.719,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 357,
+     "train_seconds": 0.030998316000022896,
+     "angles": [
+      1.4345,
+      1.3698
+     ],
+     "gates": {
+      "qubits": 8,
+      "zz_terms": 28,
+      "cnots": 56,
+      "single_qubit": 44
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.03112149648065403,
+     "p_feasible": 0.9677377373152536,
+     "shots99": 146.0,
+     "advantage_over_random": 3.9835515495237157,
+     "best_of_shots": 27.719,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 654,
+     "train_seconds": 0.08186795799997526,
+     "angles": [
+      0.8601,
+      3.3358,
+      1.3273,
+      1.4662
+     ],
+     "gates": {
+      "qubits": 8,
+      "zz_terms": 28,
+      "cnots": 112,
+      "single_qubit": 80
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.041524320122062294,
+     "p_feasible": 0.9285422832818978,
+     "shots99": 109.0,
+     "advantage_over_random": 5.315112975623974,
+     "best_of_shots": 27.719,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 980,
+     "train_seconds": 0.161769364999941,
+     "angles": [
+      1.2466,
+      1.8661,
+      2.5271,
+      1.3023,
+      1.3239,
+      1.3912
+     ],
+     "gates": {
+      "qubits": 8,
+      "zz_terms": 28,
+      "cnots": 168,
+      "single_qubit": 116
+     }
+    }
+   ]
+  },
+  {
+   "kind": "split",
+   "name": "Rider split, 8 orders",
+   "unit": "km (sum of within-rider distances)",
+   "seed": 2,
+   "qubits": 8,
+   "optimum": 28.841,
+   "optimal_solution": "rider A: orders 1, 3, 5, 8; rider B: orders 2, 4, 6, 7 (28.8 km)",
+   "brute_force_seconds": 2.4251000013464363e-05,
+   "random": {
+    "p_opt": 0.0078125,
+    "p_feasible": 0.2734375,
+    "shots99": 588.0
+   },
+   "heuristic": {
+    "objective": 28.841,
+    "seconds": 0.0012406299999838666,
+    "solution": "rider A: orders 1, 3, 5, 8; rider B: orders 2, 4, 6, 7 (28.8 km)",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 28.841,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 1.0,
+    "seconds": 0.12859656099999484,
+    "runs99": 1.0,
+    "seconds99": 0.0020093212656249193
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.02009479730408978,
+     "p_feasible": 0.629223468075373,
+     "shots99": 227.0,
+     "advantage_over_random": 2.5721340549234917,
+     "best_of_shots": 28.841,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 343,
+     "train_seconds": 0.02373057499994502,
+     "angles": [
+      0.7774,
+      1.3385
+     ],
+     "gates": {
+      "qubits": 8,
+      "zz_terms": 28,
+      "cnots": 56,
+      "single_qubit": 44
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.031855178470979656,
+     "p_feasible": 0.9816163943753572,
+     "shots99": 143.0,
+     "advantage_over_random": 4.077462844285396,
+     "best_of_shots": 28.841,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 700,
+     "train_seconds": 0.0980643149999878,
+     "angles": [
+      0.8717,
+      3.7179,
+      1.3415,
+      1.4729
+     ],
+     "gates": {
+      "qubits": 8,
+      "zz_terms": 28,
+      "cnots": 112,
+      "single_qubit": 80
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.033542660808121225,
+     "p_feasible": 0.9853176514075458,
+     "shots99": 135.0,
+     "advantage_over_random": 4.293460583439517,
+     "best_of_shots": 28.841,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1111,
+     "train_seconds": 0.21749740600000678,
+     "angles": [
+      0.8644,
+      3.3074,
+      3.3995,
+      1.3341,
+      1.4797,
+      1.5489
+     ],
+     "gates": {
+      "qubits": 8,
+      "zz_terms": 28,
+      "cnots": 168,
+      "single_qubit": 116
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.02377283361393495,
+     "p_feasible": 0.7520091756102841,
+     "shots99": 192.0,
+     "advantage_over_random": 3.042922702583674,
+     "best_of_shots": 28.841,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 357,
+     "train_seconds": 0.038314290000016626,
+     "angles": [
+      1.4047,
+      1.3666
+     ],
+     "gates": {
+      "qubits": 8,
+      "zz_terms": 28,
+      "cnots": 56,
+      "single_qubit": 44
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.032946899614712005,
+     "p_feasible": 0.9510422045768774,
+     "shots99": 138.0,
+     "advantage_over_random": 4.217203150683137,
+     "best_of_shots": 28.841,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 669,
+     "train_seconds": 0.10164773600001809,
+     "angles": [
+      0.8517,
+      3.2408,
+      1.3159,
+      1.4601
+     ],
+     "gates": {
+      "qubits": 8,
+      "zz_terms": 28,
+      "cnots": 112,
+      "single_qubit": 80
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.05607050295522922,
+     "p_feasible": 0.8553261306848328,
+     "shots99": 80.0,
+     "advantage_over_random": 7.177024378269341,
+     "best_of_shots": 28.841,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1077,
+     "train_seconds": 0.22296825399996578,
+     "angles": [
+      1.1071,
+      2.8361,
+      2.5857,
+      1.3806,
+      1.2612,
+      1.3391
+     ],
+     "gates": {
+      "qubits": 8,
+      "zz_terms": 28,
+      "cnots": 168,
+      "single_qubit": 116
+     }
+    }
+   ]
+  },
+  {
+   "kind": "split",
+   "name": "Rider split, 12 orders",
+   "unit": "km (sum of within-rider distances)",
+   "seed": 0,
+   "qubits": 12,
+   "optimum": 83.042,
+   "optimal_solution": "rider A: orders 3, 4, 8, 10, 11, 12; rider B: orders 1, 2, 5, 6, 7, 9 (83.0 km)",
+   "brute_force_seconds": 2.3011999928712612e-05,
+   "random": {
+    "p_opt": 0.00048828125,
+    "p_feasible": 0.2255859375,
+    "shots99": 9430.0
+   },
+   "heuristic": {
+    "objective": 83.042,
+    "seconds": 0.0018569600000546416,
+    "solution": "rider A: orders 1, 2, 5, 6, 7, 9; rider B: orders 3, 4, 8, 10, 11, 12 (83.0 km)",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 83.042,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 0.734375,
+    "seconds": 0.21908712499998728,
+    "runs99": 4.0,
+    "seconds99": 0.013692945312499205
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.001520501588831502,
+     "p_feasible": 0.5787232612300073,
+     "shots99": 3027.0,
+     "advantage_over_random": 3.113987253926916,
+     "best_of_shots": 83.042,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 351,
+     "train_seconds": 0.14911193699992964,
+     "angles": [
+      0.9021,
+      1.3652
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 66,
+      "cnots": 132,
+      "single_qubit": 90
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.0026675147689168496,
+     "p_feasible": 0.9719475687065808,
+     "shots99": 1725.0,
+     "advantage_over_random": 5.463070246741708,
+     "best_of_shots": 83.042,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 736,
+     "train_seconds": 0.484307815999955,
+     "angles": [
+      1.0684,
+      5.9791,
+      1.3704,
+      1.4991
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 66,
+      "cnots": 264,
+      "single_qubit": 168
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.0031192633849265634,
+     "p_feasible": 0.9945008192218933,
+     "shots99": 1475.0,
+     "advantage_over_random": 6.388251412329602,
+     "best_of_shots": 83.042,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1367,
+     "train_seconds": 1.2289998530000048,
+     "angles": [
+      0.4774,
+      1.9909,
+      5.1381,
+      1.2989,
+      1.4847,
+      1.5093
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 66,
+      "cnots": 396,
+      "single_qubit": 246
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.0018416545134588042,
+     "p_feasible": 0.7107151810535711,
+     "shots99": 2499.0,
+     "advantage_over_random": 3.771708443563631,
+     "best_of_shots": 87.77199999999999,
+     "best_of_shots_gap": 5.695912911538727,
+     "shots": 1000,
+     "evaluations": 357,
+     "train_seconds": 0.18747744899997087,
+     "angles": [
+      1.7222,
+      1.4042
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 66,
+      "cnots": 132,
+      "single_qubit": 90
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.0029623433237611295,
+     "p_feasible": 0.9308994773382263,
+     "shots99": 1553.0,
+     "advantage_over_random": 6.066879127062793,
+     "best_of_shots": 83.042,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 613,
+     "train_seconds": 0.4190368889999263,
+     "angles": [
+      1.0783,
+      4.8741,
+      1.3556,
+      1.4858
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 66,
+      "cnots": 264,
+      "single_qubit": 168
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.00962635195173105,
+     "p_feasible": 0.7133261061060064,
+     "shots99": 477.0,
+     "advantage_over_random": 19.71476879714519,
+     "best_of_shots": 83.042,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1153,
+     "train_seconds": 1.1291037380000262,
+     "angles": [
+      1.5689,
+      4.0485,
+      2.2646,
+      1.385,
+      1.2655,
+      1.3236
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 66,
+      "cnots": 396,
+      "single_qubit": 246
+     }
+    }
+   ]
+  },
+  {
+   "kind": "split",
+   "name": "Rider split, 12 orders",
+   "unit": "km (sum of within-rider distances)",
+   "seed": 1,
+   "qubits": 12,
+   "optimum": 68.22900000000001,
+   "optimal_solution": "rider A: orders 2, 4, 7, 9, 10, 11; rider B: orders 1, 3, 5, 6, 8, 12 (68.2 km)",
+   "brute_force_seconds": 2.2667999928671634e-05,
+   "random": {
+    "p_opt": 0.00048828125,
+    "p_feasible": 0.2255859375,
+    "shots99": 9430.0
+   },
+   "heuristic": {
+    "objective": 68.22900000000001,
+    "seconds": 0.0026760679999142667,
+    "solution": "rider A: orders 2, 4, 7, 9, 10, 11; rider B: orders 1, 3, 5, 6, 8, 12 (68.2 km)",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 68.22900000000001,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 0.4375,
+    "seconds": 0.22051362399997743,
+    "runs99": 9.0,
+    "seconds99": 0.031009728374996826
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.0013691451586198815,
+     "p_feasible": 0.57838548352771,
+     "shots99": 3362.0,
+     "advantage_over_random": 2.8040092848535174,
+     "best_of_shots": 68.22900000000001,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 351,
+     "train_seconds": 0.15522098599990386,
+     "angles": [
+      0.9015,
+      1.3653
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 66,
+      "cnots": 132,
+      "single_qubit": 90
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.002282372248518197,
+     "p_feasible": 0.9136547139527773,
+     "shots99": 2016.0,
+     "advantage_over_random": 4.674298364965267,
+     "best_of_shots": 68.22900000000001,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 639,
+     "train_seconds": 0.4142240969999875,
+     "angles": [
+      0.8981,
+      4.1205,
+      1.357,
+      1.5041
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 66,
+      "cnots": 264,
+      "single_qubit": 168
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.0025435959545291684,
+     "p_feasible": 0.9948828188512344,
+     "shots99": 1809.0,
+     "advantage_over_random": 5.209284514875737,
+     "best_of_shots": 68.22900000000001,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1341,
+     "train_seconds": 1.281287321999912,
+     "angles": [
+      0.4781,
+      1.9919,
+      5.1835,
+      1.2998,
+      1.4854,
+      1.5103
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 66,
+      "cnots": 396,
+      "single_qubit": 246
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.0016671874330367955,
+     "p_feasible": 0.7118107267597997,
+     "shots99": 2760.0,
+     "advantage_over_random": 3.4143998628593573,
+     "best_of_shots": 68.22900000000001,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 346,
+     "train_seconds": 0.17224534800004676,
+     "angles": [
+      1.7848,
+      1.409
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 66,
+      "cnots": 132,
+      "single_qubit": 90
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.0023988138158685442,
+     "p_feasible": 0.9682862604664205,
+     "shots99": 1918.0,
+     "advantage_over_random": 4.912770694898779,
+     "best_of_shots": 68.22900000000001,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 673,
+     "train_seconds": 0.5805339920000279,
+     "angles": [
+      1.091,
+      5.2087,
+      1.3709,
+      1.4968
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 66,
+      "cnots": 264,
+      "single_qubit": 168
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.0034406572637493103,
+     "p_feasible": 0.9362640395630465,
+     "shots99": 1337.0,
+     "advantage_over_random": 7.0464660761585876,
+     "best_of_shots": 68.22900000000001,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1159,
+     "train_seconds": 1.1891747220000752,
+     "angles": [
+      1.5502,
+      2.7239,
+      3.7584,
+      1.342,
+      1.4009,
+      1.4526
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 66,
+      "cnots": 396,
+      "single_qubit": 246
+     }
+    }
+   ]
+  },
+  {
+   "kind": "split",
+   "name": "Rider split, 12 orders",
+   "unit": "km (sum of within-rider distances)",
+   "seed": 2,
+   "qubits": 12,
+   "optimum": 83.978,
+   "optimal_solution": "rider A: orders 2, 4, 6, 7, 9, 12; rider B: orders 1, 3, 5, 8, 10, 11 (84.0 km)",
+   "brute_force_seconds": 2.327699996840238e-05,
+   "random": {
+    "p_opt": 0.00048828125,
+    "p_feasible": 0.2255859375,
+    "shots99": 9430.0
+   },
+   "heuristic": {
+    "objective": 83.978,
+    "seconds": 0.0018331899999566303,
+    "solution": "rider A: orders 1, 3, 5, 8, 10, 11; rider B: orders 2, 4, 6, 7, 9, 12 (84.0 km)",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 83.978,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 0.78125,
+    "seconds": 0.21479641899998114,
+    "runs99": 4.0,
+    "seconds99": 0.013424776187498821
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.0013920465185252736,
+     "p_feasible": 0.5782881436106119,
+     "shots99": 3306.0,
+     "advantage_over_random": 2.8509112699397603,
+     "best_of_shots": 83.978,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 348,
+     "train_seconds": 0.14722238399997423,
+     "angles": [
+      0.9016,
+      1.3653
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 66,
+      "cnots": 132,
+      "single_qubit": 90
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.00233332104844207,
+     "p_feasible": 0.9113140187566897,
+     "shots99": 1972.0,
+     "advantage_over_random": 4.778641507209359,
+     "best_of_shots": 83.978,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 660,
+     "train_seconds": 0.42043936999994,
+     "angles": [
+      0.8944,
+      4.096,
+      1.3565,
+      1.504
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 66,
+      "cnots": 264,
+      "single_qubit": 168
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.0026109528072793538,
+     "p_feasible": 0.9930625821736233,
+     "shots99": 1762.0,
+     "advantage_over_random": 5.3472313493081165,
+     "best_of_shots": 83.978,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1416,
+     "train_seconds": 1.3446928030000436,
+     "angles": [
+      0.4784,
+      1.992,
+      5.1644,
+      1.2997,
+      1.4852,
+      1.5103
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 66,
+      "cnots": 396,
+      "single_qubit": 246
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.0016893175967145912,
+     "p_feasible": 0.7111000187695841,
+     "shots99": 2724.0,
+     "advantage_over_random": 3.459722438071483,
+     "best_of_shots": 83.978,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 356,
+     "train_seconds": 0.1874534030000632,
+     "angles": [
+      1.7641,
+      1.4079
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 66,
+      "cnots": 132,
+      "single_qubit": 90
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.0024514735139775385,
+     "p_feasible": 0.9627406691337145,
+     "shots99": 1877.0,
+     "advantage_over_random": 5.020617756625999,
+     "best_of_shots": 83.978,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 648,
+     "train_seconds": 0.4526027360000171,
+     "angles": [
+      1.0825,
+      5.1213,
+      1.3679,
+      1.4962
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 66,
+      "cnots": 264,
+      "single_qubit": 168
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.004113801284268061,
+     "p_feasible": 0.8676496936826983,
+     "shots99": 1118.0,
+     "advantage_over_random": 8.425065030180988,
+     "best_of_shots": 83.978,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1306,
+     "train_seconds": 1.295536390000052,
+     "angles": [
+      1.1178,
+      3.2991,
+      2.8089,
+      1.3504,
+      1.324,
+      1.3941
+     ],
+     "gates": {
+      "qubits": 12,
+      "zz_terms": 66,
+      "cnots": 396,
+      "single_qubit": 246
+     }
+    }
+   ]
+  },
+  {
+   "kind": "split",
+   "name": "Rider split, 16 orders",
+   "unit": "km (sum of within-rider distances)",
+   "seed": 0,
+   "qubits": 16,
+   "optimum": 158.21800000000002,
+   "optimal_solution": "rider A: orders 1, 2, 5, 6, 7, 9, 13, 15; rider B: orders 3, 4, 8, 10, 11, 12, 14, 16 (158.2 km)",
+   "brute_force_seconds": 6.704899999476766e-05,
+   "random": {
+    "p_opt": 3.0517578125e-05,
+    "p_feasible": 0.196380615234375,
+    "shots99": 150900.0
+   },
+   "heuristic": {
+    "objective": 158.21800000000002,
+    "seconds": 0.005833875000007538,
+    "solution": "rider A: orders 1, 2, 5, 6, 7, 9, 13, 15; rider B: orders 3, 4, 8, 10, 11, 12, 14, 16 (158.2 km)",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 158.21800000000002,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 0.59375,
+    "seconds": 0.3318820079999796,
+    "runs99": 6.0,
+    "seconds99": 0.031113938249998085
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 0.00010592147331659737,
+     "p_feasible": 0.5467900546879614,
+     "shots99": 43475.0,
+     "advantage_over_random": 3.4708348376382627,
+     "best_of_shots": 203.264,
+     "best_of_shots_gap": 28.470844025332127,
+     "shots": 1000,
+     "evaluations": 355,
+     "train_seconds": 3.1713924160000033,
+     "angles": [
+      1.0018,
+      1.383
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 120,
+      "cnots": 240,
+      "single_qubit": 152
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.00017538890392919973,
+     "p_feasible": 0.7855842875462518,
+     "shots99": 26255.0,
+     "advantage_over_random": 5.747143603952017,
+     "best_of_shots": 162.163,
+     "best_of_shots_gap": 2.4933951889165535,
+     "shots": 1000,
+     "evaluations": 701,
+     "train_seconds": 10.911510695999937,
+     "angles": [
+      0.7507,
+      3.4087,
+      1.3478,
+      1.5149
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 120,
+      "cnots": 480,
+      "single_qubit": 288
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.00024027840924260467,
+     "p_feasible": 0.9952877134758091,
+     "shots99": 19164.0,
+     "advantage_over_random": 7.87344291406167,
+     "best_of_shots": 162.163,
+     "best_of_shots_gap": 2.4933951889165535,
+     "shots": 1000,
+     "evaluations": 1249,
+     "train_seconds": 29.96961682099993,
+     "angles": [
+      0.5569,
+      2.552,
+      6.9973,
+      1.3223,
+      1.5001,
+      1.5232
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 120,
+      "cnots": 720,
+      "single_qubit": 424
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.00012997296887943226,
+     "p_feasible": 0.6827366245841049,
+     "shots99": 35430.0,
+     "advantage_over_random": 4.258954244241236,
+     "best_of_shots": 194.00099999999998,
+     "best_of_shots_gap": 22.61626363624869,
+     "shots": 1000,
+     "evaluations": 348,
+     "train_seconds": 3.5794244910000543,
+     "angles": [
+      1.9958,
+      1.4283
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 120,
+      "cnots": 240,
+      "single_qubit": 152
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.0002204629305453253,
+     "p_feasible": 0.9407722845975137,
+     "shots99": 20887.0,
+     "advantage_over_random": 7.2241293081092195,
+     "best_of_shots": 166.957,
+     "best_of_shots_gap": 5.523391775904116,
+     "shots": 1000,
+     "evaluations": 701,
+     "train_seconds": 10.311027265999996,
+     "angles": [
+      1.2665,
+      6.7169,
+      1.3879,
+      1.5072
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 120,
+      "cnots": 480,
+      "single_qubit": 288
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.0011677163745103642,
+     "p_feasible": 0.7019295413292033,
+     "shots99": 3942.0,
+     "advantage_over_random": 38.263730159955614,
+     "best_of_shots": 158.21800000000002,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 1675,
+     "train_seconds": 38.49921392400006,
+     "angles": [
+      2.0512,
+      4.9283,
+      1.9164,
+      1.3962,
+      1.2457,
+      1.305
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 120,
+      "cnots": 720,
+      "single_qubit": 424
+     }
+    }
+   ]
+  },
+  {
+   "kind": "split",
+   "name": "Rider split, 16 orders",
+   "unit": "km (sum of within-rider distances)",
+   "seed": 1,
+   "qubits": 16,
+   "optimum": 126.59199999999998,
+   "optimal_solution": "rider A: orders 1, 3, 4, 5, 7, 8, 14, 15; rider B: orders 2, 6, 9, 10, 11, 12, 13, 16 (126.6 km)",
+   "brute_force_seconds": 5.9582000062619045e-05,
+   "random": {
+    "p_opt": 3.0517578125e-05,
+    "p_feasible": 0.196380615234375,
+    "shots99": 150900.0
+   },
+   "heuristic": {
+    "objective": 126.59199999999998,
+    "seconds": 0.0035897200000363227,
+    "solution": "rider A: orders 2, 6, 9, 10, 11, 12, 13, 16; rider B: orders 1, 3, 4, 5, 7, 8, 14, 15 (126.6 km)",
+    "gap": 0.0
+   },
+   "annealing": {
+    "objective": 126.59199999999998,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 0.65625,
+    "seconds": 0.28586809899991295,
+    "runs99": 5.0,
+    "seconds99": 0.0223334452343682
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 9.606786461055054e-05,
+     "p_feasible": 0.5466076927664816,
+     "shots99": 47935.0,
+     "advantage_over_random": 3.14795178755852,
+     "best_of_shots": 126.59199999999998,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 348,
+     "train_seconds": 3.2489687690000437,
+     "angles": [
+      1.0013,
+      1.3831
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 120,
+      "cnots": 240,
+      "single_qubit": 152
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.00014953801246208925,
+     "p_feasible": 0.7852007016104808,
+     "shots99": 30794.0,
+     "advantage_over_random": 4.900061592357741,
+     "best_of_shots": 126.59199999999998,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 695,
+     "train_seconds": 9.745754007000073,
+     "angles": [
+      0.7505,
+      3.4092,
+      1.348,
+      1.5153
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 120,
+      "cnots": 480,
+      "single_qubit": 288
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.00019756028539052802,
+     "p_feasible": 0.9961735172451589,
+     "shots99": 23308.0,
+     "advantage_over_random": 6.473655431676822,
+     "best_of_shots": 140.845,
+     "best_of_shots_gap": 11.259005308392329,
+     "shots": 1000,
+     "evaluations": 1506,
+     "train_seconds": 31.853849897000032,
+     "angles": [
+      0.5569,
+      2.5525,
+      7.0579,
+      1.3228,
+      1.5005,
+      1.5238
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 120,
+      "cnots": 720,
+      "single_qubit": 424
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.00011846520706970725,
+     "p_feasible": 0.6834352250297328,
+     "shots99": 38872.0,
+     "advantage_over_random": 3.881867905260167,
+     "best_of_shots": 138.337,
+     "best_of_shots_gap": 9.277837462082916,
+     "shots": 1000,
+     "evaluations": 341,
+     "train_seconds": 3.287907860999894,
+     "angles": [
+      2.0528,
+      1.4313
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 120,
+      "cnots": 240,
+      "single_qubit": 152
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.0001808921777451867,
+     "p_feasible": 0.9642916340542158,
+     "shots99": 25456.0,
+     "advantage_over_random": 5.927474880354278,
+     "best_of_shots": 126.59199999999998,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 695,
+     "train_seconds": 10.23945244399988,
+     "angles": [
+      1.284,
+      7.1059,
+      1.3969,
+      1.5133
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 120,
+      "cnots": 480,
+      "single_qubit": 288
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.00029795833319905984,
+     "p_feasible": 0.9432655797807683,
+     "shots99": 15454.0,
+     "advantage_over_random": 9.763498662266793,
+     "best_of_shots": 133.775,
+     "best_of_shots_gap": 5.674134226491423,
+     "shots": 1000,
+     "evaluations": 1294,
+     "train_seconds": 26.97691381200002,
+     "angles": [
+      1.7416,
+      3.6194,
+      5.2046,
+      1.3627,
+      1.4458,
+      1.4869
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 120,
+      "cnots": 720,
+      "single_qubit": 424
+     }
+    }
+   ]
+  },
+  {
+   "kind": "split",
+   "name": "Rider split, 16 orders",
+   "unit": "km (sum of within-rider distances)",
+   "seed": 2,
+   "qubits": 16,
+   "optimum": 148.186,
+   "optimal_solution": "rider A: orders 1, 3, 5, 10, 13, 14, 15, 16; rider B: orders 2, 4, 6, 7, 8, 9, 11, 12 (148.2 km)",
+   "brute_force_seconds": 6.0026000028301496e-05,
+   "random": {
+    "p_opt": 3.0517578125e-05,
+    "p_feasible": 0.196380615234375,
+    "shots99": 150900.0
+   },
+   "heuristic": {
+    "objective": 155.42800000000003,
+    "seconds": 0.00377936699987913,
+    "solution": "rider A: orders 2, 4, 5, 7, 8, 9, 10, 14; rider B: orders 1, 3, 6, 11, 12, 13, 15, 16 (155.4 km)",
+    "gap": 4.887101345606211
+   },
+   "annealing": {
+    "objective": 148.186,
+    "gap": 0.0,
+    "runs": 64,
+    "success_per_run": 0.40625,
+    "seconds": 0.30346263499995985,
+    "runs99": 9.0,
+    "seconds99": 0.04267443304686935
+   },
+   "qaoa": [
+    {
+     "objective": "mean",
+     "p": 1,
+     "p_opt": 9.447693144233051e-05,
+     "p_feasible": 0.5466474441505063,
+     "shots99": 48742.0,
+     "advantage_over_random": 3.0958200895022863,
+     "best_of_shots": 163.897,
+     "best_of_shots_gap": 10.602216133777809,
+     "shots": 1000,
+     "evaluations": 345,
+     "train_seconds": 3.055469986999924,
+     "angles": [
+      1.0014,
+      1.383
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 120,
+      "cnots": 240,
+      "single_qubit": 152
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 2,
+     "p_opt": 0.00014560861253108475,
+     "p_feasible": 0.7853166428669165,
+     "shots99": 31625.0,
+     "advantage_over_random": 4.771303015418585,
+     "best_of_shots": 159.29800000000003,
+     "best_of_shots_gap": 7.498684086215987,
+     "shots": 1000,
+     "evaluations": 694,
+     "train_seconds": 9.638839555000004,
+     "angles": [
+      0.7505,
+      3.4094,
+      1.348,
+      1.5153
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 120,
+      "cnots": 480,
+      "single_qubit": 288
+     }
+    },
+    {
+     "objective": "mean",
+     "p": 3,
+     "p_opt": 0.00019164343509604206,
+     "p_feasible": 0.9965102146416303,
+     "shots99": 24028.0,
+     "advantage_over_random": 6.279772081227106,
+     "best_of_shots": 159.29800000000003,
+     "best_of_shots_gap": 7.498684086215987,
+     "shots": 1000,
+     "evaluations": 1428,
+     "train_seconds": 29.901978254999904,
+     "angles": [
+      0.5567,
+      2.5522,
+      7.0611,
+      1.3228,
+      1.5005,
+      1.5238
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 120,
+      "cnots": 720,
+      "single_qubit": 424
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 1,
+     "p_opt": 0.00011673280018704501,
+     "p_feasible": 0.6835732493004067,
+     "shots99": 39449.0,
+     "advantage_over_random": 3.825100396529091,
+     "best_of_shots": 148.186,
+     "best_of_shots_gap": 0.0,
+     "shots": 1000,
+     "evaluations": 343,
+     "train_seconds": 3.443362583999942,
+     "angles": [
+      2.058,
+      1.4316
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 120,
+      "cnots": 240,
+      "single_qubit": 152
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 2,
+     "p_opt": 0.00017635142013260567,
+     "p_feasible": 0.9661632903080282,
+     "shots99": 26112.0,
+     "advantage_over_random": 5.778683334905223,
+     "best_of_shots": 163.418,
+     "best_of_shots_gap": 10.278973722213973,
+     "shots": 1000,
+     "evaluations": 710,
+     "train_seconds": 10.707485008000049,
+     "angles": [
+      1.2861,
+      7.1516,
+      1.3979,
+      1.5139
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 120,
+      "cnots": 480,
+      "single_qubit": 288
+     }
+    },
+    {
+     "objective": "cvar",
+     "p": 3,
+     "p_opt": 0.0002711457373660825,
+     "p_feasible": 0.951583555138323,
+     "shots99": 16982.0,
+     "advantage_over_random": 8.884903522011792,
+     "best_of_shots": 163.747,
+     "best_of_shots_gap": 10.500991996544887,
+     "shots": 1000,
+     "evaluations": 1227,
+     "train_seconds": 24.437661886999877,
+     "angles": [
+      1.7251,
+      3.5917,
+      5.2671,
+      1.3585,
+      1.4477,
+      1.4892
+     ],
+     "gates": {
+      "qubits": 16,
+      "zz_terms": 120,
+      "cnots": 720,
+      "single_qubit": 424
+     }
+    }
+   ]
+  }
+ ],
+ "summary": [
+  {
+   "kind": "route",
+   "name": "Delivery route, 3 stops",
+   "qubits": 9,
+   "instances": 3,
+   "p": 3,
+   "random_p_opt": 0.00390625,
+   "qaoa_p_opt": 0.14805782102806914,
+   "qaoa_cvar_p_opt": 0.10269759398639827,
+   "qaoa_p_feasible": 0.41331636804692357,
+   "qaoa_shots99": 29.0,
+   "random_shots99": 1177.0,
+   "qaoa_found_opt": 3,
+   "annealing_success": 0.40625,
+   "annealing_found_opt": 3,
+   "annealing_seconds": 0.1539189320000105,
+   "heuristic_found_opt": 3,
+   "heuristic_gap": 0.0,
+   "heuristic_ms": 0.16348899998774868,
+   "cnots": 180
+  },
+  {
+   "kind": "route",
+   "name": "Delivery route, 4 stops",
+   "qubits": 16,
+   "instances": 3,
+   "p": 3,
+   "random_p_opt": 3.0517578125e-05,
+   "qaoa_p_opt": 0.014530441082248234,
+   "qaoa_cvar_p_opt": 0.026060783965228287,
+   "qaoa_p_feasible": 0.15705227267701682,
+   "qaoa_shots99": 175.0,
+   "random_shots99": 150900.0,
+   "qaoa_found_opt": 3,
+   "annealing_success": 0.125,
+   "annealing_found_opt": 3,
+   "annealing_seconds": 0.27507922100005544,
+   "heuristic_found_opt": 3,
+   "heuristic_gap": 0.0,
+   "heuristic_ms": 0.3540220000104455,
+   "cnots": 504
+  },
+  {
+   "kind": "timetable",
+   "name": "Exam timetable, 4 exams \u00d7 3 slots",
+   "qubits": 12,
+   "instances": 3,
+   "p": 3,
+   "random_p_opt": 0.005859375,
+   "qaoa_p_opt": 0.17298183068231004,
+   "qaoa_cvar_p_opt": 0.10355657659048009,
+   "qaoa_p_feasible": 0.8720574354814877,
+   "qaoa_shots99": 25.0,
+   "random_shots99": 784.0,
+   "qaoa_found_opt": 3,
+   "annealing_success": 1.0,
+   "annealing_found_opt": 3,
+   "annealing_seconds": 0.2076707420000048,
+   "heuristic_found_opt": 3,
+   "heuristic_gap": 0.0,
+   "heuristic_ms": 0.10116300006757228,
+   "cnots": 108
+  },
+  {
+   "kind": "timetable",
+   "name": "Exam timetable, 5 exams \u00d7 3 slots",
+   "qubits": 15,
+   "instances": 3,
+   "p": 3,
+   "random_p_opt": 0.00054931640625,
+   "qaoa_p_opt": 0.07417851790704558,
+   "qaoa_cvar_p_opt": 0.04549275265642564,
+   "qaoa_p_feasible": 0.8925354811340982,
+   "qaoa_shots99": 60.0,
+   "random_shots99": 8382.0,
+   "qaoa_found_opt": 3,
+   "annealing_success": 1.0,
+   "annealing_found_opt": 3,
+   "annealing_seconds": 0.2774306119999892,
+   "heuristic_found_opt": 3,
+   "heuristic_gap": 0.0,
+   "heuristic_ms": 0.15340199990987458,
+   "cnots": 162
+  },
+  {
+   "kind": "split",
+   "name": "Rider split, 8 orders",
+   "qubits": 8,
+   "instances": 3,
+   "p": 3,
+   "random_p_opt": 0.0078125,
+   "qaoa_p_opt": 0.033493434423728166,
+   "qaoa_cvar_p_opt": 0.05192062845881677,
+   "qaoa_p_feasible": 0.9853176514075458,
+   "qaoa_shots99": 87.0,
+   "random_shots99": 588.0,
+   "qaoa_found_opt": 3,
+   "annealing_success": 0.796875,
+   "annealing_found_opt": 3,
+   "annealing_seconds": 0.12859656099999484,
+   "heuristic_found_opt": 3,
+   "heuristic_gap": 0.0,
+   "heuristic_ms": 1.2406299999838666,
+   "cnots": 168
+  },
+  {
+   "kind": "split",
+   "name": "Rider split, 12 orders",
+   "qubits": 12,
+   "instances": 3,
+   "p": 3,
+   "random_p_opt": 0.00048828125,
+   "qaoa_p_opt": 0.0026109528072793538,
+   "qaoa_cvar_p_opt": 0.004113801284268061,
+   "qaoa_p_feasible": 0.9945008192218933,
+   "qaoa_shots99": 1118.0,
+   "random_shots99": 9430.0,
+   "qaoa_found_opt": 3,
+   "annealing_success": 0.734375,
+   "annealing_found_opt": 3,
+   "annealing_seconds": 0.21908712499998728,
+   "heuristic_found_opt": 3,
+   "heuristic_gap": 0.0,
+   "heuristic_ms": 1.8569600000546416,
+   "cnots": 396
+  },
+  {
+   "kind": "split",
+   "name": "Rider split, 16 orders",
+   "qubits": 16,
+   "instances": 3,
+   "p": 3,
+   "random_p_opt": 3.0517578125e-05,
+   "qaoa_p_opt": 0.00019756028539052802,
+   "qaoa_cvar_p_opt": 0.00029795833319905984,
+   "qaoa_p_feasible": 0.9961735172451589,
+   "qaoa_shots99": 15454.0,
+   "random_shots99": 150900.0,
+   "qaoa_found_opt": 1,
+   "annealing_success": 0.59375,
+   "annealing_found_opt": 3,
+   "annealing_seconds": 0.30346263499995985,
+   "heuristic_found_opt": 2,
+   "heuristic_gap": 0.0,
+   "heuristic_ms": 3.77936699987913,
+   "cnots": 720
+  }
+ ],
+ "scaling": [
+  {
+   "label": "5-stop route",
+   "kind": "route",
+   "qubits": 25,
+   "cnots_per_layer": 360,
+   "statevector_gb": 0.536870912,
+   "heuristic_ms": 0.22397600014301133
+  },
+  {
+   "label": "10-stop route",
+   "kind": "route",
+   "qubits": 100,
+   "cnots_per_layer": 3420,
+   "statevector_gb": 2.028240960365167e+22,
+   "heuristic_ms": 3.1727849998333113
+  },
+  {
+   "label": "20-stop route (a rider's evening)",
+   "kind": "route",
+   "qubits": 400,
+   "cnots_per_layer": 29640,
+   "statevector_gb": 4.131599804939054e+112,
+   "heuristic_ms": 30.677319999995234
+  },
+  {
+   "label": "10 exams \u00d7 3 slots",
+   "kind": "timetable",
+   "qubits": 30,
+   "cnots_per_layer": 192,
+   "statevector_gb": 17.179869184,
+   "heuristic_ms": 0.2967129998978635
+  },
+  {
+   "label": "20 orders",
+   "kind": "split",
+   "qubits": 20,
+   "cnots_per_layer": 380,
+   "statevector_gb": 0.016777216,
+   "heuristic_ms": 5.154642999968928
+  },
+  {
+   "label": "60 orders",
+   "kind": "split",
+   "qubits": 60,
+   "cnots_per_layer": 3540,
+   "statevector_gb": 18446744073.709553,
+   "heuristic_ms": 206.4692040000864
+  }
+ ]
+}
